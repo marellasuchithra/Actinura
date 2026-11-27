@@ -1,0 +1,275 @@
+{
+  "admins": [
+    {
+      "id": "admin-1",
+      "name": "Actinura Admin",
+      "email": "admin@actinura.com",
+      "password_hash": "$2a$10$Jx/mbvYBnjgFa5VE3hAWaekjCqnk3Io6XMTabGhYmFlEaa.a6eyi2",
+      "role": "superadmin",
+      "created_at": "2026-11-09T18:39:54.467Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Full-Stack Web Development",
+      "slug": "full-stack-web-development",
+      "short_description": "Master modern full-stack engineering with React, Node.js, Express, and PostgreSQL.",
+      "description": "Comprehensive industry-aligned program designed to turn learners into production-ready full-stack software engineers. Covers modern JavaScript, React 18, state management, REST API architecture, database design with PostgreSQL, security best practices, and CI/CD deployment.",
+      "category": "Software Engineering",
+      "level": "Intermediate",
+      "image_url": "/courses/full-stack-web-development.jpg",
+      "duration": "16 Weeks",
+      "format": "Hybrid",
+      "fees": 0,
+      "status": "Open for Enquiries",
+      "is_published": true,
+      "prerequisites": [
+        "Basic HTML, CSS, and JavaScript fundamentals"
+      ],
+      "learning_outcomes": [
+        "Architect scalable full-stack web applications",
+        "Build secure RESTful APIs with Node.js and Express",
+        "Design robust relational schemas in PostgreSQL",
+        "Deploy applications to cloud production environments"
+      ],
+      "created_at": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "c2",
+      "title": "Cloud Computing & DevOps Engineering",
+      "slug": "cloud-computing-devops",
+      "short_description": "Learn modern DevOps workflows: AWS, Docker, Kubernetes, Terraform, and CI/CD pipelines.",
+      "description": "Hands-on practical training on modern cloud architecture and continuous deployment. Learn how top tech companies scale, containerize, monitor, and automate infrastructure.",
+      "category": "Cloud & Infrastructure",
+      "level": "Advanced",
+      "image_url": "/courses/cloud-computing-devops.jpg",
+      "duration": "14 Weeks",
+      "format": "Online",
+      "fees": 0,
+      "status": "Open for Enquiries",
+      "is_published": true,
+      "prerequisites": [
+        "Linux command line basics, basic networking"
+      ],
+      "learning_outcomes": [
+        "Design secure AWS multi-tier cloud infrastructure",
+        "Containerize microservices using Docker",
+        "Orchestrate production clusters with Kubernetes",
+        "Automate deployments with GitHub Actions and Terraform"
+      ],
+      "created_at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "c3",
+      "title": "Data Science & Artificial Intelligence",
+      "slug": "data-science-ai",
+      "short_description": "Transform data into predictive intelligence with Python, Machine Learning, and Deep Learning.",
+      "description": "A deep dive into statistical analysis, machine learning algorithms, data engineering pipelines, and neural networks. Build real-world predictive models and NLP applications.",
+      "category": "Data & AI",
+      "level": "Intermediate",
+      "image_url": "/courses/data-science-ai.jpg",
+      "duration": "18 Weeks",
+      "format": "Hybrid",
+      "fees": 0,
+      "status": "Open for Enquiries",
+      "is_published": true,
+      "prerequisites": [
+        "Basic Python programming, high school mathematics"
+      ],
+      "learning_outcomes": [
+        "Analyze complex datasets with Pandas, NumPy, and Matplotlib",
+        "Train supervised and unsupervised machine learning models",
+        "Build deep learning neural networks with TensorFlow and PyTorch",
+        "Deploy machine learning models as production web APIs"
+      ],
+      "created_at": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "c4",
+      "title": "Cybersecurity & Ethical Hacking",
+      "slug": "cybersecurity-ethical-hacking",
+      "short_description": "Defend digital systems and master penetration testing, network defense, and vulnerability assessment.",
+      "description": "Comprehensive cybersecurity program focused on ethical hacking, defensive security operations, threat modeling, and incident response.",
+      "category": "Security",
+      "level": "Intermediate",
+      "image_url": "/courses/cybersecurity.jpg",
+      "duration": "12 Weeks",
+      "format": "Offline",
+      "fees": 0,
+      "status": "Open for Enquiries",
+      "is_published": true,
+      "prerequisites": [
+        "Networking fundamentals, operating systems basics"
+      ],
+      "learning_outcomes": [
+        "Conduct vulnerability assessments and penetration tests",
+        "Secure Linux and Windows networks against intrusion",
+        "Analyze web application vulnerabilities (OWASP Top 10)",
+        "Implement cryptographic protocols and identity controls"
+      ],
+      "created_at": "2026-11-04T00:00:00.000Z"
+    },
+    {
+      "id": "c5",
+      "title": "Mobile Application Development",
+      "slug": "mobile-app-development",
+      "short_description": "Build native-grade cross-platform iOS and Android mobile apps using React Native.",
+      "description": "Learn to design, build, test, and release polished mobile applications for iOS and Android using React Native, native modules, device APIs, and state management.",
+      "category": "Mobile Development",
+      "level": "Beginner",
+      "image_url": "/courses/mobile-app-development.jpg",
+      "duration": "12 Weeks",
+      "format": "Online",
+      "fees": 0,
+      "status": "Open for Enquiries",
+      "is_published": true,
+      "prerequisites": [
+        "Basic JavaScript and React concepts"
+      ],
+      "learning_outcomes": [
+        "Develop cross-platform apps with single codebase in React Native",
+        "Integrate device hardware APIs (Camera, GPS, Notifications)",
+        "Manage offline state and asynchronous data synchronization",
+        "Publish apps to Apple App Store and Google Play Store"
+      ],
+      "created_at": "2026-11-05T00:00:00.000Z"
+    }
+  ],
+  "course_modules": [
+    {
+      "id": "m1",
+      "course_id": "c1",
+      "module_title": "Frontend Mastery with React & Tailwind",
+      "module_description": "Components, hooks, routing, state management, and modern responsive design.",
+      "display_order": 1
+    },
+    {
+      "id": "m2",
+      "course_id": "c1",
+      "module_title": "Backend Architecture & RESTful APIs",
+      "module_description": "Express.js, controllers, middleware, JWT authentication, and security.",
+      "display_order": 2
+    },
+    {
+      "id": "m3",
+      "course_id": "c1",
+      "module_title": "Database Design with PostgreSQL",
+      "module_description": "Relational data modeling, indexing, joins, transactions, and optimizations.",
+      "display_order": 3
+    },
+    {
+      "id": "m4",
+      "course_id": "c1",
+      "module_title": "Full-Stack Capstone Project",
+      "module_description": "Building and deploying a complete SaaS application with payment gateway.",
+      "display_order": 4
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "enq_mw9m0f98",
+      "name": "xyz",
+      "email": "rahul@gmail.com",
+      "phone": "9876543210",
+      "course_id": "c3",
+      "education": "final year",
+      "preferred_schedule": "Weekday Evenings",
+      "message": "i want to join a data science with artificial intelligence",
+      "status": "New",
+      "created_at": "2026-11-09T18:43:31.772Z"
+    },
+    {
+      "id": "enq_mw9lwe94",
+      "name": "Surathi Divya",
+      "email": "divya@actinura.com",
+      "phone": "+91 9988776655",
+      "course_id": null,
+      "education": "B.Tech Final Year",
+      "preferred_schedule": null,
+      "message": "I want to enroll in the Data Science & AI batch.",
+      "status": "New",
+      "created_at": "2026-11-09T18:40:23.848Z"
+    },
+    {
+      "id": "enq-1",
+      "name": "Aarav Patel",
+      "email": "aarav@example.com",
+      "phone": "+91 9876543210",
+      "course_id": "c1",
+      "education": "B.Tech CSE",
+      "preferred_schedule": "Weekend Cohort",
+      "message": "Looking to switch career to full-stack engineering.",
+      "status": "New",
+      "created_at": "2026-11-08T10:30:00.000Z"
+    },
+    {
+      "id": "enq-2",
+      "name": "Sneha Rao",
+      "email": "sneha@example.com",
+      "phone": "+91 9876543211",
+      "course_id": "c2",
+      "education": "Working Professional",
+      "preferred_schedule": "Evening Classes",
+      "message": "Interested in AWS & Kubernetes certification modules.",
+      "status": "Contacted",
+      "created_at": "2026-11-07T14:15:00.000Z"
+    },
+    {
+      "id": "enq-3",
+      "name": "Vikram Singh",
+      "email": "vikram@example.com",
+      "phone": "+91 9876543212",
+      "course_id": "c3",
+      "education": "MCA Graduate",
+      "preferred_schedule": "Hybrid",
+      "message": "Seeking hands-on deep learning capstone experience.",
+      "status": "Resolved",
+      "created_at": "2026-11-06T09:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "order_id": "order_DA9812401",
+      "payment_id": "pay_9812401",
+      "course_id": "c1",
+      "amount": 40500,
+      "currency": "INR",
+      "status": "captured",
+      "receipt": "REC-FS-01",
+      "created_at": "2026-11-08T11:00:00.000Z"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "question": "What is the format of the courses at Actinura Tech Academy?",
+      "answer": "We offer courses in Online, Offline, and Hybrid formats. Each course details page indicates the exact delivery format and schedule.",
+      "display_order": 1,
+      "is_published": true
+    },
+    {
+      "id": "f2",
+      "question": "Do I get practical hands-on experience during the training?",
+      "answer": "Yes. Our pedagogy emphasizes 70% practical labs and capstone projects alongside conceptual lectures.",
+      "display_order": 2,
+      "is_published": true
+    },
+    {
+      "id": "f3",
+      "question": "How do I register for a course?",
+      "answer": "Click on the \"Register Now\" button on any course card or course details page. Fill out your details, and our admissions team will contact you with batch schedules and onboarding instructions.",
+      "display_order": 3,
+      "is_published": true
+    },
+    {
+      "id": "f4",
+      "question": "Are payment installments available?",
+      "answer": "Yes, fee installment options are available for eligible programs upon request during the registration consultation.",
+      "display_order": 4,
+      "is_published": true
+    }
+  ],
+  "hackathon_registrations": []
+}
